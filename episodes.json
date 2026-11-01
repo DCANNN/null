@@ -4875,6 +4875,16 @@
                                 "name": "[DCAN] Detective Conan - 0278 [DCANSubs] (Hi10 1080p) [3F7743E4].mkv",
                                 "size": "686.81MB",
                                 "type": "file"
+                            },
+                            {
+                                "name": "[DCAN] Detective Conan - 0289 [DCANSubs] (Hi10 1080p) [FFD81CD9].mkv",
+                                "size": "554.63MB",
+                                "type": "file"
+                            },
+                            {
+                                "name": "[DCAN] Detective Conan - 0290 [DCANSubs] (Hi10 1080p) [0CB36D1D].mkv",
+                                "size": "521.88MB",
+                                "type": "file"
                             }
                         ]
                     },
@@ -5016,6 +5026,26 @@
                     {
                         "name": "[DCAN] Detective Conan - 0278 [DCANSubs] (720p WEB) [DB71D3F7].mp4",
                         "size": "242.35MB",
+                        "type": "file"
+                    },
+                    {
+                        "name": "[DCAN] Detective Conan - 0289 [DCANSubs] (1080p WEB) [B676D687].mp4",
+                        "size": "390.65MB",
+                        "type": "file"
+                    },
+                    {
+                        "name": "[DCAN] Detective Conan - 0289 [DCANSubs] (720p WEB) [398AAE99].mp4",
+                        "size": "194.45MB",
+                        "type": "file"
+                    },
+                    {
+                        "name": "[DCAN] Detective Conan - 0290 [DCANSubs] (1080p WEB) [D595A0F2].mp4",
+                        "size": "355.54MB",
+                        "type": "file"
+                    },
+                    {
+                        "name": "[DCAN] Detective Conan - 0290 [DCANSubs] (720p WEB) [34B34266].mp4",
+                        "size": "172.68MB",
                         "type": "file"
                     }
                 ]
